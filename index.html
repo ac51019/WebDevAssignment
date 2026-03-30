@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Web Dev Assignment</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+<header id="stickyHeader" class="header">
+  <h2>My Website</h2>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Gallery</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Responsive Web Assignment</h1>
+  <p>Scroll down to see sticky header & carousel</p>
+</section>
+
+<section class="carousel-section">
+  <h2>Image Carousel</h2>
+
+  <div class="carousel">
+    <button class="prev">&#10094;</button>
+
+    <div class="carousel-track">
+      <img src="https://picsum.photos/id/1015/600/400" class="carousel-img">
+      <img src="https://picsum.photos/id/1016/600/400" class="carousel-img">
+      <img src="https://picsum.photos/id/1018/600/400" class="carousel-img">
+    </div>
+
+    <button class="next">&#10095;</button>
+  </div>
+
+  <div id="zoomPreview"></div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

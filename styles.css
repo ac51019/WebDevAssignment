@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  position: fixed;
+  top: -80px;
+  left: 0;
+  width: 100%;
+  background: #111;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: top 0.4s ease;
+  z-index: 1000;
+}
+
+.header.show {
+  top: 0;
+}
+
+.header a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.hero {
+  height: 100vh;
+  background: linear-gradient(135deg,#1e3c72,#2a5298);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.carousel-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.carousel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  overflow: hidden;
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.carousel-img {
+  width: 400px;
+  margin: 10px;
+  cursor: zoom-in;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.carousel-img:hover {
+  transform: scale(1.05);
+}
+
+.prev, .next {
+  font-size: 24px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+#zoomPreview {
+  width: 300px;
+  height: 200px;
+  margin: 20px auto;
+  background-size: cover;
+  background-position: center;
+  border: 2px solid #ccc;
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .carousel-img {
+    width: 250px;
+  }
+
+  .header nav {
+    display: none;
+  }
+}
